@@ -1,0 +1,54 @@
+[
+  {
+    "device": "cpu",
+    "flipped": false,
+    "seam": 4097,
+    "controls": 8194,
+    "bad_seam": 0,
+    "bad_control": 0,
+    "zero": 0,
+    "center_grad": 1.0,
+    "max_distance_error": 0.0,
+    "max_fd_error": 7.62939453125e-06,
+    "mean_seam_grad": 1.0
+  },
+  {
+    "device": "cpu",
+    "flipped": true,
+    "seam": 4097,
+    "controls": 8194,
+    "bad_seam": 0,
+    "bad_control": 0,
+    "zero": 0,
+    "center_grad": 1.0,
+    "max_distance_error": 0.0,
+    "max_fd_error": 7.62939453125e-06,
+    "mean_seam_grad": 1.0
+  },
+  {
+    "device": "cuda:0",
+    "flipped": false,
+    "seam": 4097,
+    "controls": 8194,
+    "bad_seam": 2249,
+    "bad_control": 0,
+    "zero": 2249,
+    "center_grad": 0.0,
+    "max_distance_error": 0.0,
+    "max_fd_error": 5.7220458984375e-06,
+    "mean_seam_grad": 0.45106175541877747
+  },
+  {
+    "device": "cuda:0",
+    "flipped": true,
+    "seam": 4097,
+    "controls": 8194,
+    "bad_seam": 2249,
+    "bad_control": 0,
+    "zero": 2249,
+    "center_grad": 0.0,
+    "max_distance_error": 0.0,
+    "max_fd_error": 5.7220458984375e-06,
+    "mean_seam_grad": 0.45106175541877747
+  }
+]
